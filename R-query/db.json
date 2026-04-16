@@ -1,0 +1,111 @@
+{
+  "superheroes": [
+    {
+      "ID": 1,
+      "name": "Superman  ali",
+      "alt": "Clark Kent you are saadali rasala ",
+      "id": "4a11"
+    },
+    {
+      "id": "2",
+      "name": "Batman",
+      "alt": "Bruce Wayne"
+    },
+    {
+      "id": "3",
+      "name": "Spider-Man",
+      "alt": "Peter Parker"
+    }
+  ],
+  "friends": [
+    {
+      "id": "4",
+      "name": "Ali Khan",
+      "email": "ali@example.com",
+      "age": 22,
+      "city": "Lahore",
+      "isOnline": true,
+      "image": "https://i.pravatar.cc/150?img=1"
+    },
+    {
+      "id": "5",
+      "name": "Saad Ali",
+      "email": "saad@example.com",
+      "age": 21,
+      "city": "Karachi",
+      "isOnline": false,
+      "image": "https://i.pravatar.cc/150?img=2"
+    },
+    {
+      "id": "6",
+      "name": "Hassan Raza",
+      "email": "hassan@example.com",
+      "age": 24,
+      "city": "Islamabad",
+      "isOnline": true,
+      "image": "https://i.pravatar.cc/150?img=3"
+    },
+    {
+      "id": "10",
+      "name": "sadique egg"
+    },
+    {
+      "id": "10",
+      "name": "sadique egg"
+    },
+    {
+      "id": "10",
+      "name": "sadique egg"
+    }
+  ],
+  "users": [
+    {
+      "id": "vishvas@example.com",
+      "channelId": "codeevolution"
+    }
+  ],
+  "channels": [
+    {
+      "id": "codeevolution",
+      "courses": [
+        "react",
+        "vue",
+        "angular"
+      ]
+    }
+  ],
+  "colors": [
+    {
+      "id": "1",
+      "label": "red"
+    },
+    {
+      "id": "2",
+      "label": "blue"
+    },
+    {
+      "id": "3",
+      "label": "green"
+    },
+    {
+      "id": "4",
+      "label": "yellow"
+    },
+    {
+      "id": "5",
+      "label": "black"
+    },
+    {
+      "id": "6",
+      "label": "white"
+    },
+    {
+      "id": "7",
+      "label": "orange"
+    },
+    {
+      "id": "8",
+      "label": "purple"
+    }
+  ]
+}
